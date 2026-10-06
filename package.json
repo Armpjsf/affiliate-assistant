@@ -1,0 +1,18 @@
+{
+  "name": "affiliate-assistant",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "ผู้ช่วยนายหน้า Shopee/TikTok: คัดสินค้าตามเทรนด์ + เขียนแคปชัน + ส่งเข้า Telegram",
+  "scripts": {
+    "daily": "node --no-warnings --env-file-if-exists=.env src/run.ts",
+    "sample": "node --no-warnings --env-file-if-exists=.env src/run.ts --sample",
+    "check": "node --no-warnings --env-file-if-exists=.env src/run.ts --check",
+    "bot": "node --env-file-if-exists=.env scripts/dev-poll.js",
+    "set-webhook": "node --env-file-if-exists=.env scripts/set-webhook.js",
+    "brief": "node --env-file-if-exists=.env -e \"import('./lib/trends.js').then(m=>m.buildBrief()).then(b=>console.log(JSON.stringify(b,null,1)))\""
+  },
+  "engines": {
+    "node": ">=23.6"
+  }
+}
