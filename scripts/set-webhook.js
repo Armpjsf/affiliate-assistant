@@ -16,6 +16,7 @@ await tg('setWebhook', {
 await tg('setMyCommands', {
   commands: [
     { command: 'trend', description: 'วันนี้ควรหาสินค้าอะไร' },
+    { command: 'idea', description: 'ไอเดียโพสต์เพจที่ไม่ใช่โพสต์ขาย' },
     { command: 'help', description: 'วิธีใช้' },
   ],
 });
