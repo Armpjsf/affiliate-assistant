@@ -1,0 +1,26 @@
+{
+  "_note": "ตัวละครหลักประจำช่องสำหรับทำซีรีส์ Google Flow 3 EP จบ — ใช้ตัวละครชุดเดิมทุกเรื่องเพื่อสร้างความผูกพันและจำง่าย",
+  "characters": [
+    {
+      "id": "A",
+      "name": "กัส",
+      "name_en": "Gus",
+      "role": "หนุ่มออฟฟิศช่างสงสัย จิตใจดี ขี้เล่น ใส่แว่นกลม เสื้อเชิ้ตแขนสั้นสีขาว กางเกงยีนส์",
+      "look": "A cheerful 25-year-old Asian young man with round glasses, neat short black hair, wearing an oversized white short-sleeve buttoned shirt, blue denim jeans, and brown canvas shoes. Friendly expressive eyes."
+    },
+    {
+      "id": "B",
+      "name": "มิน",
+      "name_en": "Min",
+      "role": "สาวสายประหยัด ฉลาด คล่องแคล่ว เพื่อนสนิทของกัส ชอบหาวิธีแก้ปัญหาชีวิตประจำวัน",
+      "look": "A bright energetic 24-year-old Asian young woman with a short bob haircut, wearing a pastel yellow hoodie, white tote bag, and dark trousers. Curious, smart, and witty expression."
+    },
+    {
+      "id": "C",
+      "name": "ก้อนส้ม",
+      "name_en": "Gonsom",
+      "role": "แมวส้มตัวกลมจอมกวน สัตว์เลี้ยงประจำห้อง ชอบขโมยของและทำให้เกิดเหตุการณ์เข้าใจผิด",
+      "look": "A chubby round orange tabby cat with short stubby legs, big curious golden eyes, and a cute pink nose. Fluffy and slightly mischievous."
+    }
+  ]
+}

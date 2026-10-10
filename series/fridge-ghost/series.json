@@ -1,0 +1,443 @@
+{
+  "title": "ตู้เย็นผีสิง",
+  "logline": "ของในตู้เย็นของนุ่นหายทุกคืน เธอสงสัยรูมเมทใหม่กับแมวอ้วน — แต่ความจริงในกล้องวงจรปิดทำให้เธออยากมุดดิน",
+  "format": {
+    "episodes": 3,
+    "shotSeconds": 4,
+    "fps": 24,
+    "frames": 97,
+    "width": 512,
+    "height": 768
+  },
+  "style": "Simple flat 2D cartoon animation, clean thick black outlines, soft pastel colors, cozy sitcom style, vertical frame, consistent character design",
+  "negative": "photorealistic, realistic, 3d render, anime, low quality, deformed, extra limbs, extra fingers, morphing, blurry, text, letters, watermark, logo",
+  "characters": {
+    "NOON": "a cute chubby cartoon girl with a big round head, short straight black bob hair with bangs, rosy cheeks, small dot eyes, wearing a bright yellow hoodie and grey sweatpants",
+    "PHU": "a tall skinny cartoon young man with messy brown hair and big round glasses, wearing a dark green sweater",
+    "KHAOPAN": "a fat round white cartoon cat with orange ears and a tiny pink nose"
+  },
+  "places": {
+    "KITCHEN": "a tiny cozy apartment kitchen with light blue cabinets and a small white refrigerator",
+    "KITCHEN_NIGHT": "a tiny apartment kitchen at night, dark blue shadows, the only light comes from the refrigerator",
+    "LIVING": "a small cozy apartment living room with a beige sofa and a desk with a computer",
+    "BEDROOM": "a small cozy bedroom with a single bed and a round lamp"
+  },
+  "products": [
+    {
+      "ep": 3,
+      "shot": 4,
+      "name": "กล้องวงจรปิดจิ๋ว WiFi",
+      "search": "กล้องวงจรปิดจิ๋ว wifi"
+    },
+    {
+      "ep": 3,
+      "shot": 7,
+      "name": "กล่องล็อกตั้งเวลา",
+      "search": "กล่องล็อคตั้งเวลา"
+    }
+  ],
+  "episodes": [
+    {
+      "ep": 1,
+      "title": "ใครกินพุดดิ้งฉัน",
+      "hook": "ตู้เย็นเปิดกลางดึก ชั้นที่เคยมีพุดดิ้งว่างเปล่า",
+      "ending": "มือเงาดำค่อยๆ เอื้อมเข้าไปในตู้เย็นที่เปิดเอง",
+      "shots": [
+        {
+          "who": [],
+          "place": "KITCHEN_NIGHT",
+          "action": "inside view of an open refrigerator at night, looking out from inside the fridge, empty white shelves, one small yellow sticky note on an empty shelf, cold white light",
+          "sub": "ครั้งที่ห้าแล้ว…",
+          "vo": "ครั้งที่ห้าแล้วนะ"
+        },
+        {
+          "who": [
+            "NOON"
+          ],
+          "place": "KITCHEN_NIGHT",
+          "action": "NOON stares into the open refrigerator, her face lit from below, eyes go huge and mouth drops open in shock",
+          "sub": "พุดดิ้งฉันหายอีกแล้ว!!",
+          "vo": "พุดดิ้งฉันหายอีกแล้ว!"
+        },
+        {
+          "who": [
+            "NOON"
+          ],
+          "place": "KITCHEN",
+          "action": "daytime, NOON holds an empty milk carton upside down and shakes it, a single drop falls, she frowns",
+          "sub": "จันทร์: นมหาย",
+          "vo": "วันจันทร์ นมหาย"
+        },
+        {
+          "who": [
+            "NOON"
+          ],
+          "place": "KITCHEN",
+          "action": "NOON opens a sausage pack and finds it empty, she looks inside the bag with one eye squinting",
+          "sub": "พุธ: ไส้กรอกหาย",
+          "vo": "วันพุธ ไส้กรอกหาย"
+        },
+        {
+          "who": [
+            "NOON"
+          ],
+          "place": "KITCHEN",
+          "action": "NOON looks at a birthday cake plate where only one candle remains standing, the cake is gone, a tiny sad cloud over her head",
+          "sub": "ศุกร์: เค้กวันเกิดตัวเอง…หาย",
+          "vo": "วันศุกร์ เค้กวันเกิดตัวเอง ก็หาย"
+        },
+        {
+          "who": [
+            "NOON"
+          ],
+          "place": "LIVING",
+          "action": "NOON slowly narrows her eyes and leans toward the camera like a detective, dramatic lighting",
+          "sub": "ในห้องนี้มีแค่สองคน…กับหนึ่งแมว",
+          "vo": "ในห้องนี้ มีแค่สองคน กับหนึ่งแมว"
+        },
+        {
+          "who": [
+            "PHU"
+          ],
+          "place": "LIVING",
+          "action": "late at night PHU sits at the computer desk wearing a gaming headset, surrounded by snack wrappers, the screen glows on his glasses",
+          "sub": "ภู รูมเมทใหม่ ตื่นทั้งคืน",
+          "vo": "ผู้ต้องสงสัยคนที่หนึ่ง ภู รูมเมทใหม่ ตื่นทั้งคืน"
+        },
+        {
+          "who": [
+            "PHU"
+          ],
+          "place": "LIVING",
+          "action": "PHU slowly turns his head toward the camera while chewing chips, crumbs on his chin, deadpan face",
+          "sub": "(กร๊อบ… กร๊อบ…)",
+          "vo": ""
+        },
+        {
+          "who": [
+            "KHAOPAN"
+          ],
+          "place": "KITCHEN",
+          "action": "KHAOPAN the cat sleeps on top of the refrigerator, then opens one eye and licks its lips slowly",
+          "sub": "ข้าวปั้น ชอบนอนบนตู้เย็น",
+          "vo": "ผู้ต้องสงสัยคนที่สอง ข้าวปั้น ชอบนอนบนตู้เย็น"
+        },
+        {
+          "who": [
+            "NOON"
+          ],
+          "place": "KITCHEN",
+          "action": "NOON in pajamas angrily sticks a big paper note on the refrigerator door with both hands",
+          "sub": "ใครกินของฉัน…รู้ตัวด้วย!",
+          "vo": "ใครกินของฉัน รู้ตัวไว้ด้วย"
+        },
+        {
+          "who": [],
+          "place": "KITCHEN_NIGHT",
+          "action": "dark kitchen at night, the white refrigerator door is wide open and glowing, a black shadow silhouette of a hand and arm reaches into the bright fridge, spooky cartoon mood",
+          "sub": "ตีสาม…",
+          "vo": ""
+        },
+        {
+          "who": [
+            "NOON"
+          ],
+          "place": "BEDROOM",
+          "action": "NOON lies in bed under a blanket with eyes wide open staring at the ceiling, determined face",
+          "sub": "พรุ่งนี้…ฉันจะจับให้ได้ | EP2 ปฏิบัติการตีสาม",
+          "vo": "พรุ่งนี้ ฉันจะจับให้ได้"
+        }
+      ]
+    },
+    {
+      "ep": 2,
+      "title": "ปฏิบัติการตีสาม",
+      "hook": "นุ่นถือไฟฉายส่องคางในความมืด กระซิบว่าคืนนี้แหละ",
+      "ending": "รอยเท้าแป้งเดินกลับไปที่ห้องของนุ่นเอง — แล้วภูยื่นมือถือมาให้ดู",
+      "shots": [
+        {
+          "who": [
+            "NOON"
+          ],
+          "place": "KITCHEN_NIGHT",
+          "action": "NOON holds a flashlight under her chin in the dark, her face glows spooky, she whispers with a sly grin",
+          "sub": "คืนนี้แหละ…",
+          "vo": "คืนนี้แหละ"
+        },
+        {
+          "who": [
+            "NOON"
+          ],
+          "place": "KITCHEN",
+          "action": "NOON sprinkles white flour on the floor in front of the refrigerator like a trap, flour cloud puffs up",
+          "sub": "กับดักแป้ง ✔",
+          "vo": "กับดักแป้ง เรียบร้อย"
+        },
+        {
+          "who": [
+            "NOON"
+          ],
+          "place": "KITCHEN",
+          "action": "NOON ties a small golden bell to the refrigerator handle with a string and taps it, it jingles",
+          "sub": "กระดิ่งเตือนภัย ✔",
+          "vo": "กระดิ่งเตือนภัย เรียบร้อย"
+        },
+        {
+          "who": [
+            "NOON"
+          ],
+          "place": "LIVING",
+          "action": "NOON hides behind the sofa wrapped in a blanket, holding a broom like a sword, only her eyes peeking out",
+          "sub": "รอ…",
+          "vo": ""
+        },
+        {
+          "who": [],
+          "place": "LIVING",
+          "action": "close-up of a round wall clock in the dark, the hands move from 2:59 to 3:00",
+          "sub": "03:00",
+          "vo": ""
+        },
+        {
+          "who": [],
+          "place": "KITCHEN_NIGHT",
+          "action": "the small bell on the refrigerator handle shakes and rings, the refrigerator light switches on",
+          "sub": "(กริ๊ง!)",
+          "vo": ""
+        },
+        {
+          "who": [
+            "NOON"
+          ],
+          "place": "KITCHEN_NIGHT",
+          "action": "NOON leaps out from behind the sofa swinging the broom, fierce battle cry face",
+          "sub": "จับได้แล้ววว!",
+          "vo": "จับได้แล้ว!"
+        },
+        {
+          "who": [
+            "PHU"
+          ],
+          "place": "KITCHEN_NIGHT",
+          "action": "PHU in pajamas holding a glass of water jumps in fright, water splashes into the air, glasses crooked",
+          "sub": "ผมแค่มากินน้ำ!!",
+          "vo": "ผมแค่มากินน้ำ!",
+          "lines": [
+            {
+              "who": "PHU",
+              "text": "ผมแค่มากินน้ำ!"
+            }
+          ]
+        },
+        {
+          "who": [
+            "NOON",
+            "PHU"
+          ],
+          "place": "KITCHEN_NIGHT",
+          "action": "NOON points at a white smudge on PHU's mouth accusingly, PHU wipes it and shows it is toothpaste foam",
+          "sub": "แล้วที่ปากนั่น? — ยาสีฟันครับ!",
+          "vo": "แล้วที่ปากนั่นอะไร? ยาสีฟันครับ!",
+          "lines": [
+            {
+              "who": "NOON",
+              "text": "แล้วที่ปากนั่นอะไร?"
+            },
+            {
+              "who": "PHU",
+              "text": "ยาสีฟันครับ!"
+            }
+          ]
+        },
+        {
+          "who": [
+            "KHAOPAN"
+          ],
+          "place": "KITCHEN_NIGHT",
+          "action": "KHAOPAN the cat sits on top of the refrigerator calmly watching the argument below, slowly blinking, unbothered",
+          "sub": "(ข้าวปั้น: …)",
+          "vo": ""
+        },
+        {
+          "who": [
+            "NOON"
+          ],
+          "place": "KITCHEN",
+          "action": "morning light, NOON follows a trail of white flour footprints on the floor, the footprints lead into her own bedroom door, she freezes confused",
+          "sub": "รอยเท้า…ไปห้องฉันเองเหรอ?",
+          "vo": "รอยเท้า ไปห้องฉันเองเหรอ"
+        },
+        {
+          "who": [
+            "NOON",
+            "PHU"
+          ],
+          "place": "LIVING",
+          "action": "PHU quietly holds out his phone toward NOON, the glowing screen lights her face which turns pale",
+          "sub": "ผมว่าคุณต้องดูนี่… | EP3 ความจริงในคลิป",
+          "vo": "ผมว่าคุณต้องดูนี่",
+          "lines": [
+            {
+              "who": "PHU",
+              "text": "ผมว่าคุณต้องดูนี่"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ep": 3,
+      "title": "ความจริงในคลิป",
+      "hook": "ภาพกล้องวงจรปิดกลางคืน: ร่างในฮู้ดสีเหลือง หลับตา เดินเข้าหาตู้เย็น",
+      "ending": "ความลับสุดท้าย — ไส้กรอกเป็นฝีมือข้าวปั้นจริงๆ",
+      "shots": [
+        {
+          "who": [
+            "NOON"
+          ],
+          "place": "KITCHEN_NIGHT",
+          "action": "grainy green night-vision security camera view from above, NOON in her yellow hoodie walks toward the refrigerator with eyes closed and arms stretched forward, sleepwalking",
+          "sub": "คืนวันพุธ 03:12",
+          "vo": ""
+        },
+        {
+          "who": [
+            "NOON"
+          ],
+          "place": "KITCHEN_NIGHT",
+          "action": "night-vision camera view, sleepwalking NOON eats a pudding cup with eyes closed and a blissful smile",
+          "sub": "(งั่ม งั่ม…)",
+          "vo": ""
+        },
+        {
+          "who": [
+            "NOON"
+          ],
+          "place": "LIVING",
+          "action": "NOON covers her bright red face with both hands in extreme embarrassment, steam comes out of her head",
+          "sub": "นั่น…ฉันเองเหรอ?!",
+          "vo": "นั่น ฉันเองเหรอ!"
+        },
+        {
+          "who": [
+            "PHU"
+          ],
+          "place": "KITCHEN",
+          "action": "PHU points shyly at a tiny white mini wifi camera placed on the kitchen shelf, scratching his head",
+          "sub": "ผมติดกล้องจิ๋วไว้…กลัวโดนหาว่ากินเอง",
+          "vo": "ผมแอบติดกล้องจิ๋วไว้ กลัวโดนหาว่ากินเอง",
+          "lines": [
+            {
+              "who": "PHU",
+              "text": "ผมแอบติดกล้องจิ๋วไว้ กลัวโดนหาว่ากินเอง"
+            }
+          ]
+        },
+        {
+          "who": [
+            "KHAOPAN"
+          ],
+          "place": "KITCHEN_NIGHT",
+          "action": "night-vision camera view, KHAOPAN the cat licks up crumbs that fall on the floor, then looks up at the camera guiltily",
+          "sub": "ส่วนข้าวปั้น…ได้เศษๆ",
+          "vo": "ส่วนข้าวปั้น ได้แค่เศษ"
+        },
+        {
+          "who": [
+            "NOON",
+            "PHU"
+          ],
+          "place": "LIVING",
+          "action": "NOON bows deeply to apologize to PHU, PHU laughs and waves his hands saying it is okay",
+          "sub": "ขอโทษนะภู… — ไม่เป็นไรครับ 555",
+          "vo": "ขอโทษนะภู ไม่เป็นไรครับ",
+          "lines": [
+            {
+              "who": "NOON",
+              "text": "ขอโทษนะภู"
+            },
+            {
+              "who": "PHU",
+              "text": "ไม่เป็นไรครับ"
+            }
+          ]
+        },
+        {
+          "who": [
+            "NOON",
+            "PHU"
+          ],
+          "place": "KITCHEN",
+          "action": "PHU hands NOON a clear plastic timed lock box, she puts a pudding cup inside and sets the timer dial to seven o'clock",
+          "sub": "กล่องล็อกตั้งเวลา — เปิดได้ 7 โมง",
+          "vo": "ใส่กล่องล็อกตั้งเวลา เปิดได้เจ็ดโมงเช้า"
+        },
+        {
+          "who": [
+            "NOON",
+            "KHAOPAN"
+          ],
+          "place": "KITCHEN_NIGHT",
+          "action": "sleepwalking NOON with eyes closed tries to pull open the locked clear box but it will not open, she turns around and walks back, KHAOPAN sits on the box looking smug",
+          "sub": "(ดึง… ดึง… ไม่ออก)",
+          "vo": ""
+        },
+        {
+          "who": [
+            "NOON"
+          ],
+          "place": "KITCHEN",
+          "action": "bright morning, the box clicks open at seven o'clock, NOON eats the pudding with a huge happy smile and sparkles around her",
+          "sub": "พุดดิ้งยังอยู่! 🥹",
+          "vo": "พุดดิ้งยังอยู่!"
+        },
+        {
+          "who": [
+            "NOON",
+            "PHU"
+          ],
+          "place": "KITCHEN",
+          "action": "PHU sits next to NOON holding a second spoon, they share the pudding and both blush a little, warm soft lighting",
+          "sub": "แบ่งกันกินนะ",
+          "vo": "แบ่งกันกินนะ",
+          "lines": [
+            {
+              "who": "PHU",
+              "text": "แบ่งกันกินนะ"
+            }
+          ]
+        },
+        {
+          "who": [
+            "KHAOPAN"
+          ],
+          "place": "KITCHEN_NIGHT",
+          "action": "night-vision camera view, KHAOPAN the cat stands on its hind legs, opens the refrigerator with its paw and drags out a sausage, then winks at the camera",
+          "sub": "ส่วนไส้กรอก… ฝีมือข้าวปั้นจริงๆ",
+          "vo": "ส่วนไส้กรอก ฝีมือข้าวปั้นจริงๆ"
+        },
+        {
+          "who": [
+            "NOON",
+            "PHU",
+            "KHAOPAN"
+          ],
+          "place": "LIVING",
+          "action": "NOON, PHU and KHAOPAN the cat sit together on the sofa and wave at the camera, cheerful ending pose",
+          "sub": "จบ 💛 อยากดูเรื่องไหนต่อ คอมเมนต์เลย",
+          "vo": ""
+        }
+      ]
+    }
+  ],
+  "voices": {
+    "NOON": {
+      "voice": "Leda",
+      "style": "เสียงผู้หญิงวัยทำงาน สดใส ตลก แบบตัวการ์ตูนซิทคอม"
+    },
+    "PHU": {
+      "voice": "Puck",
+      "style": "เสียงผู้ชายวัยรุ่น ใจดี ขี้อาย พูดสุภาพ"
+    }
+  }
+}
